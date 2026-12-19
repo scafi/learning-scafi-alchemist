@@ -3,7 +3,7 @@ kiwisolver==1.5.1
 matplotlib==3.11.2
 numpy==2.5.5
 Pillow==13.0.0
-pyparsing==3.3.3
+pyparsing==3.3.4
 python-dateutil==4.0.0
 ruamel.yaml==0.19.1
 ruamel.yaml.clib==0.2.15
